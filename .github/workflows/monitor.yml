@@ -29,12 +29,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-          cache: pip
-
-      - run: pip install -r requirements.txt
+      # setup-python на self-hosted macOS лезет в /Users/runner → постоянный venv рядом с runner.
+      - name: Python venv
+        run: |
+          V="$HOME/actions-runner-belgrade/venv"
+          [ -x "$V/bin/python" ] || /usr/bin/env python3 -m venv "$V"
+          "$V/bin/pip" install -q -r requirements.txt
+          echo "$V/bin" >> "$GITHUB_PATH"
 
       - run: command -v surge >/dev/null || npm install -g surge
 
