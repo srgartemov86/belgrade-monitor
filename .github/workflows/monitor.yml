@@ -20,7 +20,11 @@ permissions:
 
 jobs:
   cycle:
-    runs-on: ubuntu-latest
+    # С 09.12.2026 — self-hosted runner на Mac Сергея (Сербия, домашний IP):
+    # halooglasi (Cloudflare) и nekretnine (DataDome) режут DC-IP GitHub, а
+    # прокси DataImpulse умер 23.11 и halooglasi молча отдавал 0 лотов.
+    # Пока Mac спит — джоб ждёт в очереди (concurrency держит один pending).
+    runs-on: [self-hosted, belgrade-mac]
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
@@ -32,15 +36,17 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - run: npm install -g surge
+      - run: command -v surge >/dev/null || npm install -g surge
 
       - name: Write Google OAuth token
-        run: echo "$GOOGLE_TOKEN_JSON" > /tmp/google-token.json
+        run: echo "$GOOGLE_TOKEN_JSON" > "$RUNNER_TEMP/google-token.json"
         env:
           GOOGLE_TOKEN_JSON: ${{ secrets.GOOGLE_TOKEN_JSON }}
 
       - name: Surge auth (~/.netrc — gen_map деплоит только при его наличии)
+        # На Mac ~/.netrc с surge уже есть — не перезаписываем личный файл.
         run: |
+          grep -q 'machine surge.surge.sh' ~/.netrc 2>/dev/null && exit 0
           printf 'machine surge.surge.sh\n  login %s\n  password %s\n' "$SURGE_LOGIN" "$SURGE_TOKEN" > ~/.netrc
           chmod 600 ~/.netrc
         env:
@@ -57,12 +63,11 @@ jobs:
         env:
           BG_DATA: ${{ github.workspace }}/data
           BG_PUBLIC: ${{ github.workspace }}/public
-          GOOGLE_TOKEN_PATH: /tmp/google-token.json
+          GOOGLE_TOKEN_PATH: ${{ runner.temp }}/google-token.json
           TG_SESSION: ${{ secrets.TG_SESSION }}
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_API_ID: ${{ secrets.TG_API_ID }}
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
-          HALO_PROXY: ${{ secrets.HALO_PROXY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIZZA_QUIET: '1'
 

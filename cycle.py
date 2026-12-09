@@ -1149,7 +1149,14 @@ def run_process():
             ('halooglasi', curl_sweep.sweep_halooglasi, 16),
         ]:
             try:
-                all_l.extend(fn(pages=pages))
+                got = fn(pages=pages)
+                all_l.extend(got)
+                # Ноль лотов = источник лёг (бан/прокси/вёрстка), а не «нет объявлений»:
+                # у всех четырёх сайтов в выдаче всегда десятки лотов. Раньше halooglasi
+                # молча отдавал 0 с 23.11 по 09.12 (умер прокси), а цикл считался успешным.
+                if not got:
+                    sources_down.append(name)
+                    sweep_errors.append(f'{name}:empty')
             except Exception as e:
                 sources_down.append(name)
                 sweep_errors.append(f'{name}:{type(e).__name__}')
