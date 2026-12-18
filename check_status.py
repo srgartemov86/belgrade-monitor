@@ -39,9 +39,9 @@ STATE_PATH = os.path.join(os.environ.get('BG_DATA', '/Users/dodo/pizzeria-locati
                           'state.json')
 
 # Throttling per source (per cycle)
-MAX_PER_CYCLE_PER_SOURCE = {'4zida.rs': 15, 'nekretnine.rs': 10, 'halooglasi.com': 15, 'cityexpert.rs': 25}
+MAX_PER_CYCLE_PER_SOURCE = {'4zida.rs': 15, 'nekretnine.rs': 10, 'halooglasi.com': 15, 'cityexpert.rs': 25, 'eurorent.rs': 15}
 SOURCE_BUDGET_SEC = 150  # источники идут параллельно, итог < 300 с таймаута финализа
-DELAY_SEC_PER_SOURCE = {'4zida.rs': 1.5, 'nekretnine.rs': 0.4, 'halooglasi.com': 1.0, 'cityexpert.rs': 0.3}
+DELAY_SEC_PER_SOURCE = {'4zida.rs': 1.5, 'nekretnine.rs': 0.4, 'halooglasi.com': 1.0, 'cityexpert.rs': 0.3, 'eurorent.rs': 0.5}
 
 # Don't check lots seen < this many hours ago (avoid checking fresh sweep results)
 MIN_AGE_HOURS = 6
@@ -87,6 +87,14 @@ def is_dead(src, http_code, size, title, valid_to=None):
         if 'nije više aktuelan' in title_l or 'nije pronađen' in title_l or 'oglas ne postoji' in title_l:
             return 'dead'
         if title:
+            return 'alive'
+        return 'unknown'
+
+    if src == 'eurorent.rs':
+        # снятый лот: 200 и тело «no result» (9 байт); живой — полная страница
+        if size < 1000:
+            return 'dead'
+        if title and 'izdavanje' in title_l:
             return 'alive'
         return 'unknown'
 

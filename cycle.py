@@ -13,6 +13,7 @@ import argparse, fcntl, json, os, re, subprocess, sys, time
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import quote
+import html as html_lib
 from math import radians, sin, cos, asin, sqrt
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -507,6 +508,51 @@ def parse_cityexpert(html, item):
     return out
 
 
+_ER_FLOOR = {'prizemlje': 'prizemlje', 'visoko prizemlje': 'visoko prizemlje',
+             'suteren': 'suteren', 'podrum': 'podrum', 'mezanin': 'mezanin'}
+
+
+def parse_eurorent(html, item):
+    """eurorent.rs, сербская detail-страница: <li><span class="name">Sprat</span>
+    <span class="value">Prizemlje</span></li>, <p class="desc">…</p>, og:image,
+    слайды slides:[…] (URL = detail + '/1600/1200/' + файл). Точного адреса нет:
+    на статичной карте только полигон зоны (path=…|lat,lon|…) → центроид полигона,
+    geo_source='district_centroid' + флаг uncertain_address."""
+    out = {}
+    specs = dict((html_lib.unescape(re.sub(r'<[^>]+>', '', k)).strip().lower(),
+                  html_lib.unescape(re.sub(r'<[^>]+>', '', v)).strip())
+                 for k, v in re.findall(r'<span class="name">(.*?)</span>\s*<span class="value">(.*?)</span>', html, re.S))
+    fl = (specs.get('sprat') or '').lower().strip()
+    if fl:
+        m = re.match(r'^(\d+)', fl)
+        out['floor'] = f'{m.group(1)}. sprat' if m else _ER_FLOOR.get(fl, fl)
+    else:
+        out['floor'] = ''
+    dm = re.search(r'<p class="desc">(.*?)</p>', html, re.S)
+    desc = html_lib.unescape(re.sub(r'<[^>]+>', ' ', dm.group(1))).strip() if dm else ''
+    tip = specs.get('tip objekta') or ''
+    out['description'] = (f'{desc}\nTip objekta: {tip}' if tip else desc).strip()
+    cm = re.search(r'visina[^0-9]{0,30}(\d[\.,]?\d*)\s*m', desc.lower())
+    if cm:
+        try: out['ceiling'] = float(cm.group(1).replace(',', '.'))
+        except Exception: pass
+    pm = re.search(r'path=[^"]*?((?:\|-?\d+\.\d+,-?\d+\.\d+)+)', html)
+    if pm:
+        pts = [tuple(map(float, x.split(','))) for x in pm.group(1).strip('|').split('|')]
+        if len(pts) > 1 and pts[0] == pts[-1]:
+            pts = pts[:-1]
+        if pts:
+            out['lat'] = round(sum(a for a, _ in pts) / len(pts), 6)
+            out['lon'] = round(sum(b for _, b in pts) / len(pts), 6)
+            out['geo_source'] = 'district_centroid'
+    og = re.search(r'og:image"\s*content="([^"]+)"', html)
+    out['photo_url'] = quote(og.group(1), safe=':/') if og else None
+    out['street'] = item.get('street') or ''
+    out['title'] = ''
+    out['address_imprecise'] = True
+    return out
+
+
 def extract_district(cand, detail):
     src = cand.get('source')
 
@@ -538,6 +584,10 @@ def extract_district(cand, detail):
 
     if src == 'cityexpert.rs':
         return cand.get('municipality') or 'Unknown'
+
+    if src == 'eurorent.rs':
+        muni, sub = cand.get('municipality') or '', cand.get('subdistrict') or ''
+        return f"{muni} ({sub})" if muni and sub else (muni or 'Unknown')
 
     if src == 'nekretnine.rs':
         sub_raw = (detail.get('subdistrict') or '').strip()
@@ -591,6 +641,12 @@ def extract_photo_urls(html, source, max_n=10):
         elif source == 'cityexpert.rs':
             cand = re.findall(r'(?:https:)?//img\.cityexpert\.rs/properties/720x/[^"\\\s@]+?\.jpe?g', html)
             urls = ['https:' + u if u.startswith('//') else u for u in dict.fromkeys(cand)]
+        elif source == 'eurorent.rs':
+            m = re.search(r'slides:(\[[^\]]*\])', html)
+            og = re.search(r'og:image"\s*content="([^"]+)/1600/1200/[^"/]+"', html)
+            if m and og:
+                base = quote(og.group(1), safe=':/')
+                urls = [f'{base}/1600/1200/{f}' for f in json.loads(html_lib.unescape(m.group(1)))]
     except Exception:
         pass
     return urls[:max_n]
@@ -903,6 +959,7 @@ def parse_detail(html, cand):
     if src == 'nekretnine.rs': return parse_nekretnine(html)
     if src == 'halooglasi.com': return parse_halooglasi(html)
     if src == 'cityexpert.rs': return parse_cityexpert(html, cand)
+    if src == 'eurorent.rs': return parse_eurorent(html, cand)
     return {}
 
 
@@ -1007,8 +1064,9 @@ def find_active_duplicate(s, rec, self_key):
     addr = (rec.get('address') or '').strip().lower()
 
     def _geo_ok(r):
+        gs = str(r.get('geo_source') or '')
         return (r.get('geo_lat') is not None
-                and not str(r.get('geo_source') or '').startswith('nominatim'))
+                and not gs.startswith('nominatim') and gs != 'district_centroid')
 
     recent_cutoff = (datetime.now(timezone.utc) - timedelta(days=21)).isoformat()
     for k, v in s['listings'].items():
@@ -1030,6 +1088,12 @@ def find_active_duplicate(s, rec, self_key):
         _d1 = (rec.get('district') or '').split('(')[0].strip().lower()
         _d2 = (v.get('district') or '').split('(')[0].strip().lower()
         if va == a and vp == p and _d1 and _d1 == _d2:
+            return k, v
+        # eurorent (и любой лот с координатами центра зоны): точки нет, сверяем
+        # общину при уже совпавших площади ±3 м² и цене ±3% (агентство кросс-постит
+        # те же помещения, что уже пришли с nekretnine/4zida).
+        if (str(rec.get('geo_source') or '') == 'district_centroid'
+                and _d1 and _d1 == _d2):
             return k, v
 
         vlat, vlon = v.get('geo_lat'), v.get('geo_lon')
@@ -1147,6 +1211,7 @@ def run_process():
             ('nekretnine', curl_sweep.sweep_nekretnine, 6),
             ('cityexpert', curl_sweep.sweep_cityexpert, 3),
             ('halooglasi', curl_sweep.sweep_halooglasi, 16),
+            ('eurorent', curl_sweep.sweep_eurorent, 3),
         ]:
             try:
                 got = fn(pages=pages)
@@ -1374,7 +1439,9 @@ def run_process():
             if 'lat' in detail:
                 rec['geo_lat'] = detail['lat']
                 rec['geo_lon'] = detail['lon']
-                rec['geo_source'] = 'detail'
+                rec['geo_source'] = detail.get('geo_source') or 'detail'
+            if detail.get('address_imprecise') and 'uncertain_address' not in rec['flags']:
+                rec['flags'].append('uncertain_address')
             if detail.get('refreshed_at'): rec['refreshed_at'] = detail['refreshed_at']
             if detail.get('published_at'): rec['published_at'] = detail['published_at']
             if detail.get('photo_url'): rec['photo_url'] = detail['photo_url']
@@ -2117,7 +2184,7 @@ def cmd_finalize():
     # Sweep zombies: listings >24h old without any terminal status → mark dead.
     # Also flag legacy keys (not matching <src>_<id> with known prefix) — they can't
     # be re-attached by future sweeps.
-    KNOWN_PREFIXES = ('4zida_', 'nekretnine_', 'halooglasi_', 'cityexpert_')
+    KNOWN_PREFIXES = ('4zida_', 'nekretnine_', 'halooglasi_', 'cityexpert_', 'eurorent_')
     zombie_cutoff = datetime.now(timezone.utc) - timedelta(hours=24)
     zombies_marked, legacy_marked = 0, 0
 

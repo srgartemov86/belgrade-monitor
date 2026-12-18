@@ -6,6 +6,7 @@ Reports candidates without sending Telegram or updating state.
 """
 import json, os, re, subprocess, time, sys, html as html_lib
 from urllib.parse import quote, urlencode
+import requests
 
 try:
     from curl_cffi import requests as cffi_requests
@@ -308,6 +309,64 @@ def sweep_cityexpert(pages=3):
             break
     return listings
 
+_ER_UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+
+
+def sweep_eurorent(pages=3):
+    """eurorent.rs (агентство EuroRent, добавлен 2026-12-18): JSON-выдача категории
+    retail (lokal), Белград. GET /en/rent/retail/belgrade/?listing&start=N → {total,
+    more, start, estates:[{id, link, title:'Retail space, 106 m<sup>2</sup>', price:'€3,700',
+    location:'VRAČAR, HRAM SV. SAVE'}]}, 24 на страницу, всего ~50 лотов.
+    Слаг именно `retail`: `retail-space` молча отдаёт квартиры.
+    id = 'er<num>': голые 5-значные id совпали бы с cityexpert в known_ids()."""
+    listings = []
+    for p in range(pages):
+        url = f'https://eurorent.rs/en/rent/retail/belgrade/?listing&start={p * 24}'
+        try:
+            r = requests.get(url, headers={'User-Agent': _ER_UA}, timeout=20)
+            d = r.json()
+        except Exception as e:
+            print(f'  eurorent p{p+1}: FAIL {type(e).__name__}', file=sys.stderr)
+            continue
+        if 'retail' not in (d.get('title') or '').lower():
+            print(f'  eurorent p{p+1}: unexpected category {d.get("title")!r}', file=sys.stderr)
+            break
+        for e in d.get('estates') or []:
+            num = str(e.get('id') or '').strip()
+            link = e.get('link') or ''
+            if not num.isdigit() or '/rent/retail-space/belgrade/' not in link:
+                continue
+            am = re.search(r'([\d.,]+)\s*m<sup>', e.get('title') or '')
+            area = None
+            if am:
+                try: area = int(round(float(am.group(1).replace('.', '').replace(',', '.'))))
+                except Exception: pass
+            pm = re.sub(r'[^\d]', '', e.get('price') or '')
+            price = int(pm) if pm else None
+            loc = [x.strip() for x in (e.get('location') or '').split(',', 1)]
+            muni = loc[0].title() if loc and loc[0] else ''
+            sub = loc[1].title() if len(loc) > 1 else ''
+            # детальная страница — сербская версия (описание на сербском: фильтры
+            # стоп-слов и перевод «Кратко» рассчитаны на него)
+            sr = link.replace('/en/rent/', '/sr/izdavanje/').replace('/belgrade/', '/beograd/')
+            listings.append({
+                'source': 'eurorent.rs',
+                'id': 'er' + num,
+                'url': 'https://eurorent.rs' + quote(sr, safe='/'),
+                'name': ', '.join(x for x in (sub, muni) if x),
+                'price': price,
+                'area': area,
+                'type': 'lokal',
+                'municipality': muni,
+                'subdistrict': sub,
+                'street': sub,
+            })
+        _v(f'  eurorent p{p+1}: {len(d.get("estates") or [])} listings total={d.get("total")}')
+        if not d.get('more'):
+            break
+    return listings
+
+
 def _balanced_brace(s, start):
     i = s.find('{', start)
     if i < 0: return None
@@ -423,7 +482,7 @@ _KEY_PREFIXES = [
     'nekretnine.rs::', '4zida.rs::', 'halooglasi.com::', 'cityexpert.rs::',
     'nekretnine_', '4zida_', 'halooglasi_', 'cityexpert_',
     'nekretnine.rs:', '4zida.rs:', 'halooglasi.com:', 'cityexpert.rs:',
-    'halooglasi:',
+    'halooglasi:', 'eurorent_',
 ]
 
 def known_ids():
