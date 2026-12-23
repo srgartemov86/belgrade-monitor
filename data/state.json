@@ -620,7 +620,7 @@
       "geo_lon": 20.492604,
       "dist_from_center_km": 4.48,
       "geo_source": "detail",
-      "last_seen_at": "2026-12-22T17:53:29.315149+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "photos_checked_at": "2026-06-11T10:31:17.415861+00:00",
       "score": 49,
       "score_data": {
@@ -2068,7 +2068,7 @@
       "geo_lat": 44.795080295686,
       "geo_lon": 20.478032040051,
       "geo_source": "detail",
-      "last_seen_at": "2026-12-22T16:53:20.569419+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "photos_checked_at": "2026-06-11T10:31:17.415861+00:00",
       "photo_urls": [
         "https://resizer2.4zida.rs/zA_98xhl49eqqsRfqzyBIMZctf4FoizUJhNybEGgwmM/rs:fit:1920:1080:0/bG9jYWw6Ly8vNjlhOThkOGIyMDBlNjUyZGI0MDk3NDQzLzE4MDQwYzhkYmJfd20.jpeg",
@@ -2595,7 +2595,7 @@
       "geo_lat": 44.841645474716,
       "geo_lon": 20.490687956699,
       "geo_source": "detail",
-      "last_seen_at": "2026-12-22T16:53:20.569419+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "photos_checked_at": "2026-06-11T10:31:17.415861+00:00",
       "photo_urls": [
         "https://resizer2.4zida.rs/Tuz9fEtPRDIJNI6fnRU3q2QD1kqsTThXwQ_lVrNsLLY/rs:fit:1920:1080:0/bG9jYWw6Ly8vNjkyOWViN2MzYTMzMmQwOGUwMDQ0ZTdlLzVhM2RlMGYzNWRfd20.jpeg",
@@ -2743,7 +2743,7 @@
       "geo_lat": 44.826874,
       "geo_lon": 20.4535935,
       "geo_source": "detail",
-      "last_seen_at": "2026-12-22T16:53:20.569419+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "photos_checked_at": "2026-06-11T10:31:17.415861+00:00",
       "photo_urls": [
         "https://resizer2.4zida.rs/0pThAsMfo-ZjqrU6PU3uMTeRPJTYlavqNk0k9uZV6HM/rs:fit:1920:1080:0/bG9jYWw6Ly8vNjNjZTcwZGE0MjRlOTNlMGVlMDkwZWFkL2RjOWI5YWQwZjdfd20.jpeg",
@@ -3645,7 +3645,7 @@
       "geo_lat": 44.810793792721,
       "geo_lon": 20.436822536239,
       "geo_source": "detail",
-      "last_seen_at": "2026-12-22T16:53:20.569419+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "photos_checked_at": "2026-06-11T10:31:17.415861+00:00",
       "photo_urls": [
         "https://resizer2.4zida.rs/C1jVNSKPvzoZrA1WgknaxelcqypKIOkJD19iES89kkQ/rs:fit:1920:1080:0/bG9jYWw6Ly8vNjlmZGUyMzAwM2FmMzQ2YjcxMDI3YWViLzgwZTM4OGM4NTNfd20.jpeg",
@@ -4994,7 +4994,7 @@
       "geo_lat": 44.80984,
       "geo_lon": 20.398748,
       "geo_source": "detail",
-      "last_seen_at": "2026-12-22T17:53:29.315149+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "photos_checked_at": "2026-06-11T10:31:17.415861+00:00",
       "photo_urls": [
         "https://img.halooglasi.com/slike/oglasi/Thumbs/260422/l/preimium-lokali---novi-beograd--airport-cirty-5425647057799-71815494812.jpg",
@@ -5263,7 +5263,7 @@
       "geo_lat": 44.7842,
       "geo_lon": 20.4801,
       "geo_source": "detail",
-      "last_seen_at": "2026-12-22T17:53:29.315149+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "photos_checked_at": "2026-06-11T10:31:17.415861+00:00",
       "photo_urls": [
         "https://img.halooglasi.com/slike/oglasi/Thumbs/260408/l/poslovni-prostor-na-dva-nivoa---lokal-sa-izlo-5425647005494-71815357563.jpg",
@@ -7353,7 +7353,7 @@
       "district": "Unknown",
       "subdistrict": null,
       "first_seen_at": "2026-05-18T16:45:38.372932+00:00",
-      "last_seen_at": "2026-12-22T16:53:20.569419+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -8175,7 +8175,7 @@
       "district": "Novi Beograd (Blok 11c Stari Merkator)",
       "subdistrict": null,
       "first_seen_at": "2026-05-19T18:08:29.837677+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260571+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549990+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -9149,7 +9149,7 @@
       "district": "Unknown",
       "subdistrict": null,
       "first_seen_at": "2026-05-25T05:44:14.876003+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260664+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550332+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -10277,7 +10277,8 @@
         "https://www.nekretnine.rs/oglasi/1692201/",
         "https://www.nekretnine.rs/oglasi/1712517/",
         "https://www.nekretnine.rs/oglasi/1734859/",
-        "https://www.nekretnine.rs/oglasi/1755115/"
+        "https://www.nekretnine.rs/oglasi/1755115/",
+        "https://www.nekretnine.rs/oglasi/1774883/"
       ],
       "score": 65,
       "score_data": {
@@ -10436,7 +10437,7 @@
       "district": "Savski venac (Dedinje)",
       "subdistrict": null,
       "first_seen_at": "2026-05-26T11:26:18.027687+00:00",
-      "last_seen_at": "2026-12-22T17:53:29.315149+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -10857,7 +10858,7 @@
       "district": "Unknown",
       "subdistrict": null,
       "first_seen_at": "2026-05-26T20:08:02.483723+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260432+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549511+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -12095,7 +12096,7 @@
       "district": "Unknown",
       "subdistrict": null,
       "first_seen_at": "2026-05-28T15:07:17.301188+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260534+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549863+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -14293,7 +14294,7 @@
       "district": "Voždovac (Dušanovac)",
       "subdistrict": null,
       "first_seen_at": "2026-05-30T10:59:22.690513+00:00",
-      "last_seen_at": "2026-12-22T17:53:29.315149+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -14928,7 +14929,7 @@
       "district": "Stari grad (Dorćol)",
       "subdistrict": null,
       "first_seen_at": "2026-06-01T09:08:39.664148+00:00",
-      "last_seen_at": "2026-12-22T17:53:29.315149+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -17042,7 +17043,7 @@
       "district": "Novi Beograd (Tošin bunar)",
       "subdistrict": null,
       "first_seen_at": "2026-06-02T12:08:38.008797+00:00",
-      "last_seen_at": "2026-12-22T17:53:29.315149+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -17795,7 +17796,7 @@
       "district": "Unknown",
       "subdistrict": null,
       "first_seen_at": "2026-06-02T17:18:09.720230+00:00",
-      "last_seen_at": "2026-12-22T16:53:20.569419+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -19921,7 +19922,7 @@
       "district": "Novi Beograd (Blok 70 (kineski tržni centar))",
       "subdistrict": null,
       "first_seen_at": "2026-06-04T11:07:50.686482+00:00",
-      "last_seen_at": "2026-12-22T17:53:29.315149+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -22148,7 +22149,7 @@
       "district": "Unknown",
       "subdistrict": null,
       "first_seen_at": "2026-06-06T10:21:01.139556+00:00",
-      "last_seen_at": "2026-12-22T16:53:20.569419+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -22286,7 +22287,7 @@
       "district": "Unknown",
       "subdistrict": null,
       "first_seen_at": "2026-06-06T10:21:03.933770+00:00",
-      "last_seen_at": "2026-12-22T16:53:20.569419+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -22641,7 +22642,7 @@
       "district": "Unknown",
       "subdistrict": null,
       "first_seen_at": "2026-06-06T13:08:12.977871+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260497+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549737+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -22832,7 +22833,7 @@
       "district": "Vračar (Juzni Bulevar)",
       "subdistrict": null,
       "first_seen_at": "2026-06-06T15:08:06.307132+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260566+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549975+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -24816,7 +24817,7 @@
       "district": "Novi Beograd (Blok 43)",
       "subdistrict": null,
       "first_seen_at": "2026-06-09T14:33:09.787301+00:00",
-      "last_seen_at": "2026-12-22T16:53:20.569419+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -30537,7 +30538,7 @@
       "district": "Vračar (Bulevar Kralja Aleksandra)",
       "subdistrict": null,
       "first_seen_at": "2026-06-15T12:08:13.652771+00:00",
-      "last_seen_at": "2026-12-22T15:54:35.967221+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -30886,7 +30887,7 @@
       "district": "Unknown",
       "subdistrict": null,
       "first_seen_at": "2026-06-15T13:08:18.861989+00:00",
-      "last_seen_at": "2026-12-22T15:54:35.967221+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -30988,7 +30989,7 @@
       "district": "Unknown",
       "subdistrict": null,
       "first_seen_at": "2026-06-15T13:08:20.390916+00:00",
-      "last_seen_at": "2026-12-22T15:54:35.967221+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -31058,7 +31059,7 @@
       "district": "Unknown",
       "subdistrict": null,
       "first_seen_at": "2026-06-15T13:08:20.838813+00:00",
-      "last_seen_at": "2026-12-22T16:53:20.569419+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -35994,7 +35995,7 @@
       "district": "Unknown",
       "subdistrict": null,
       "first_seen_at": "2026-06-19T14:08:19.934226+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260739+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550601+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -36222,7 +36223,7 @@
       "address": "Kneza Višeslava",
       "district": "",
       "first_seen_at": "2026-06-20T11:55:55.376076+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260671+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550351+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -38253,7 +38254,7 @@
       "address": "Sremčica",
       "district": "Unknown",
       "first_seen_at": "2026-06-20T18:08:27.153235+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260529+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549844+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -38921,7 +38922,7 @@
       "address": "Blagoja Parovica",
       "district": "Unknown",
       "first_seen_at": "2026-06-21T13:03:11.842205+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260403+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549393+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -40751,7 +40752,7 @@
       "address": "Strazarska kosa",
       "district": "",
       "first_seen_at": "2026-06-22T17:19:04.291449+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260735+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550587+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -41411,7 +41412,7 @@
       "address": "Bulevar revolucije",
       "district": "",
       "first_seen_at": "2026-06-23T10:08:20.905594+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260703+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550473+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -41918,7 +41919,7 @@
       "address": "ESAD PASINA",
       "district": "Unknown",
       "first_seen_at": "2026-06-23T12:08:34.734587+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260694+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550433+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -42410,7 +42411,7 @@
       "address": "Vukov Spomenik",
       "district": "",
       "first_seen_at": "2026-06-23T14:08:22.467961+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260542+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549888+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -42723,7 +42724,7 @@
       "address": "Ustanička",
       "district": "Unknown",
       "first_seen_at": "2026-06-23T19:09:14.778403+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260660+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550313+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -43692,7 +43693,7 @@
       "address": "Cvetanova ćuprija",
       "district": "Unknown",
       "first_seen_at": "2026-06-25T09:17:51.740763+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260605+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550119+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -43712,7 +43713,7 @@
       "address": "Kneza Miloša",
       "district": "Savski Venac (Centar)",
       "first_seen_at": "2026-06-25T09:17:52.365646+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260611+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550141+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -45316,7 +45317,7 @@
       "address": "Vojvode Stepe 197",
       "district": "Unknown",
       "first_seen_at": "2026-06-25T19:10:26.808457+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260424+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549470+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -48313,7 +48314,7 @@
       "district": "Novi Beograd (Blok 67a (A blok))",
       "subdistrict": null,
       "first_seen_at": "2026-06-29T13:42:06.947122+00:00",
-      "last_seen_at": "2026-12-22T16:53:20.569419+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -49443,7 +49444,7 @@
       "address": "Kneza Miloša",
       "district": "Savski Venac (Kneza Milosa)",
       "first_seen_at": "2026-07-02T05:23:18.433024+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260548+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549916+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -49620,7 +49621,7 @@
       "address": "Mladenovac (mesto)",
       "district": "",
       "first_seen_at": "2026-07-02T05:23:21.145028+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260561+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549959+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -53698,7 +53699,7 @@
       "address": "Brankova",
       "district": "Savski Venac (Zeleni Venac)",
       "first_seen_at": "2026-07-06T08:08:17.857255+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260441+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549543+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -55141,7 +55142,8 @@
         "https://www.nekretnine.rs/oglasi/1692025/",
         "https://www.nekretnine.rs/oglasi/1712355/",
         "https://www.nekretnine.rs/oglasi/1734687/",
-        "https://www.nekretnine.rs/oglasi/1754901/"
+        "https://www.nekretnine.rs/oglasi/1754901/",
+        "https://www.nekretnine.rs/oglasi/1774715/"
       ]
     },
     "nekretnine_1254719": {
@@ -56717,7 +56719,7 @@
       "address": "Ovča",
       "district": "Unknown",
       "first_seen_at": "2026-07-09T11:07:49.419999+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260518+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549805+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -61235,7 +61237,7 @@
       "address": "Terazije",
       "district": "",
       "first_seen_at": "2026-07-15T14:31:12.488688+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260509+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549775+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -66054,7 +66056,7 @@
       "district": "Novi Beograd (Blok 23)",
       "subdistrict": null,
       "first_seen_at": "2026-07-23T08:30:27.594653+00:00",
-      "last_seen_at": "2026-12-22T16:53:20.569419+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -78065,7 +78067,7 @@
       "district": "Novi Beograd (Blok 65)",
       "subdistrict": null,
       "first_seen_at": "2026-08-16T10:38:34.030808+00:00",
-      "last_seen_at": "2026-12-22T15:54:35.967221+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -80925,7 +80927,7 @@
       "address": "Dorćol",
       "district": "Unknown",
       "first_seen_at": "2026-08-21T09:52:10.790960+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260556+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549939+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -81317,7 +81319,7 @@
       "address": "Ružićeva",
       "district": "Savski Venac (Dedinje)",
       "first_seen_at": "2026-08-21T16:50:51.730402+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260730+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550571+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -96849,7 +96851,7 @@
       "address": "Neimar",
       "district": "Vračar (Neimar)",
       "first_seen_at": "2026-09-21T18:40:49.719635+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260677+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550372+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -97234,7 +97236,7 @@
       "address": "ZVEZDARA",
       "district": "Zvezdara (Centar)",
       "first_seen_at": "2026-09-22T14:54:28.608973+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260632+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550217+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -98501,7 +98503,7 @@
       "address": "BLOK 29",
       "district": "Novi Beograd (Blok 29)",
       "first_seen_at": "2026-09-23T12:53:15.421507+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260480+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549676+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -104280,7 +104282,7 @@
       "district": "Stari Grad (Dorcol)",
       "subdistrict": null,
       "first_seen_at": "2026-10-05T15:53:24.350454+00:00",
-      "last_seen_at": "2026-12-22T15:54:35.967221+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -105701,7 +105703,7 @@
       "address": "Smederevski Put",
       "district": "Zvezdara (Mali Mokri Lug)",
       "first_seen_at": "2026-10-07T11:53:17.983108+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260306+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549193+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -110621,7 +110623,7 @@
       "address": "Partizanske avijacije",
       "district": "Novi Beograd (Bezanijska Kosa 1)",
       "first_seen_at": "2026-10-17T14:12:22.833193+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260576+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550013+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -113100,7 +113102,7 @@
       "district": "Vračar (Krunska)",
       "subdistrict": null,
       "first_seen_at": "2026-10-22T08:53:24.535512+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260652+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550284+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -113217,7 +113219,7 @@
       "district": "Vračar (Krunska)",
       "subdistrict": null,
       "first_seen_at": "2026-10-22T09:05:47.497032+00:00",
-      "last_seen_at": "2026-12-22T16:53:20.569419+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -113315,7 +113317,7 @@
       "address": "Senjak",
       "district": "Savski Venac (Senjak)",
       "first_seen_at": "2026-10-22T14:53:22.311461+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260622+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550184+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -116948,7 +116950,7 @@
       "district": "Vračar (Crveni krst)",
       "subdistrict": null,
       "first_seen_at": "2026-10-29T16:57:57.377326+00:00",
-      "last_seen_at": "2026-12-22T16:53:20.569419+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -117000,7 +117002,8 @@
         "https://www.nekretnine.rs/oglasi/1708929/",
         "https://www.nekretnine.rs/oglasi/1711555/",
         "https://www.nekretnine.rs/oglasi/1733905/",
-        "https://www.nekretnine.rs/oglasi/1754137/"
+        "https://www.nekretnine.rs/oglasi/1754137/",
+        "https://www.nekretnine.rs/oglasi/1773995/"
       ]
     },
     "4zida_6ae35dce7898cc617b032fdb": {
@@ -120099,7 +120102,7 @@
       "address": "Bulevar kneza Aleksandra Karađorđevića",
       "district": "Savski Venac (Dedinje)",
       "first_seen_at": "2026-11-05T06:54:03.611574+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260588+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550056+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -128887,7 +128890,7 @@
       "address": "Palmira Toljatija",
       "district": "Novi Beograd (Blok 11c Stari Merkator)",
       "first_seen_at": "2026-11-20T06:53:37.931001+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260719+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550533+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -130039,7 +130042,7 @@
       "address": "Milutina Milankovića 1c",
       "district": "Novi Beograd (Blok 23)",
       "first_seen_at": "2026-11-24T06:52:58.145115+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260397+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549373+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -134810,7 +134813,7 @@
       "address": "Banovo Brdo",
       "district": "Čukarica (Banovo Brdo)",
       "first_seen_at": "2026-12-07T13:52:55.684172+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260366+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549266+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -134915,7 +134918,7 @@
       "address": "Dubljanska",
       "district": "Vračar (Hram Svetog Save)",
       "first_seen_at": "2026-12-07T16:52:57.183111+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260594+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550079+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -136758,7 +136761,7 @@
       "address": "Sremčica",
       "district": "Čukarica (Sremcica)",
       "first_seen_at": "2026-12-09T14:58:47.981612+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260710+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550497+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -138236,7 +138239,7 @@
       "address": "Tadeuša Košćuška",
       "district": "Stari Grad (Kalemegdan)",
       "first_seen_at": "2026-12-11T11:52:33.662008+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260598+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550098+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -140508,7 +140511,7 @@
       "address": "Terazije",
       "district": "Stari Grad (Terazije)",
       "first_seen_at": "2026-12-16T12:56:52.469013+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260491+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549717+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -141126,7 +141129,7 @@
       "address": "Mihaila Todorovića",
       "district": "",
       "first_seen_at": "2026-12-18T04:27:12.633496+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260356+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549154+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -141145,7 +141148,7 @@
       "address": "HRAM SVETOG SAVE",
       "district": "Vračar (Hram Svetog Save)",
       "first_seen_at": "2026-12-18T04:27:13.302395+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260409+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549417+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -141439,7 +141442,7 @@
       "district": "Stari grad (Dorćol)",
       "subdistrict": null,
       "first_seen_at": "2026-12-18T18:12:19.259502+00:00",
-      "last_seen_at": "2026-12-22T16:53:20.569419+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -141715,7 +141718,7 @@
       "district": "Stari Grad (Terazije)",
       "subdistrict": null,
       "first_seen_at": "2026-12-18T18:25:32.164026+00:00",
-      "last_seen_at": "2026-12-22T20:24:44.676441+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -141782,7 +141785,7 @@
       "district": "Stari Grad (Dorćol)",
       "subdistrict": null,
       "first_seen_at": "2026-12-18T18:26:13.133327+00:00",
-      "last_seen_at": "2026-12-22T20:24:44.676441+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -141904,7 +141907,7 @@
       "district": "Čukarica (Banovo Brdo)",
       "subdistrict": null,
       "first_seen_at": "2026-12-18T18:27:03.316755+00:00",
-      "last_seen_at": "2026-12-22T20:24:44.676441+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -142023,7 +142026,7 @@
       "district": "Savski Venac (Senjak)",
       "subdistrict": null,
       "first_seen_at": "2026-12-18T18:27:40.002582+00:00",
-      "last_seen_at": "2026-12-22T20:24:44.676441+00:00",
+      "last_seen_at": "2026-12-23T07:31:26.339025+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -143636,7 +143639,7 @@
       "address": "Partizanske avijacije",
       "district": "Novi Beograd (Bezanijska Kosa 1)",
       "first_seen_at": "2026-12-21T16:52:30.877410+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260617+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.550169+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -143823,7 +143826,7 @@
       "address": "Omladinskih brigada",
       "district": "Novi Beograd (Blok 65)",
       "first_seen_at": "2026-12-22T07:13:25.801145+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260387+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549333+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -144292,7 +144295,7 @@
       "address": "SKUPŠTINA",
       "district": "Stari Grad (Skupstina)",
       "first_seen_at": "2026-12-22T15:52:33.215605+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260459+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549602+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -144311,7 +144314,7 @@
       "address": "Poslovni prostor, Centar - Skupština - Terazije, Beograd",
       "district": "Centar - Skupština - Terazije",
       "first_seen_at": "2026-12-22T15:52:33.594935+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260751+00:00",
+      "last_seen_at": "2026-12-23T07:26:40.530567+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -144356,7 +144359,7 @@
       "address": "Maksima Gorkog",
       "district": "Vračar (Maksima Gorkog)",
       "first_seen_at": "2026-12-22T16:52:26.573728+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260447+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549564+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -144374,7 +144377,7 @@
       "address": "Koste Jovanovića",
       "district": "Voždovac (Autokomanda)",
       "first_seen_at": "2026-12-22T16:52:26.930110+00:00",
-      "last_seen_at": "2026-12-22T20:24:29.260454+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.549585+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -144644,6 +144647,711 @@
       "flags": [
         "floor=vpr",
         "price_per_m2=15.0"
+      ]
+    },
+    "nekretnine_1773903": {
+      "source": "nekretnine.rs",
+      "id": "1773903",
+      "url": "https://www.nekretnine.rs/oglasi/1773903/",
+      "area_m2": 164,
+      "price_eur": 4200,
+      "floor": null,
+      "address": "",
+      "district": "Zemun Polje",
+      "subdistrict": null,
+      "first_seen_at": "2026-12-23T07:25:02.320680+00:00",
+      "last_seen_at": "2026-12-23T07:25:02.320696+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "office:\\bposlovna\\s+zgrada\\b",
+        "uncertain_floor"
+      ],
+      "description": "Izdaje se jedinstven poslovni prostor od merenih 1150 m na Batajničkom drumu. Poslovna zgrada se sastoji od više kancelarija, dva mokra čvora i magacinske hale od 990 m. Ispred zgrade nalazi se parking prostor, manje dvorište, kao i pristup kamionima i šleperima.\nStruktura prostora: prizemni ulazni prostor koji se može koristiti kao recepcija ili izložbeni salon, sa jednim mokrim čvorom. Iz ovog prostora direktno se prolazi u halu (magacinski prostor), a stepenicama se dolazi na sprat gde se nalaze još tri kancelarije i drugi mokri čvor.\nIdealno za: magacine i skladišta, rent-a-car i radionice, showroom i izložbene salone, distributivne centre, logistiku i skladištenje robe, servisne delatnosti, laku proizvodnju i pakovanje, trgovinu na veliko uz kancelarijske aktivnosti, kao i druge poslovne namene uz mogućnost prilagođavanja prostora.\nProstor odlikuje fleksibilnost, dobra pristupačnost za teretna vozila i mogućnost kombinovanja kancelarijskog, prodajnog i magacinskog dela na jednom mestu.\n\nZa više informacija kontaktirajte nas i pogledajte prostor.\n\nAgencijska provizija 50% vrednosti jedne mesečne zakupnine\nAgent: Jasna Šnajder, br. licence: 2844\n\"Art nekretnine\" d.o.o. Beograd\nReg. br. 339\n069/425-02-88\n069/425-02-99\nSD02\nID 17360 .",
+      "geo_lat": 44.8705101,
+      "geo_lon": 20.35167313,
+      "geo_source": "detail",
+      "refreshed_at": "2026-12-22",
+      "published_at": "2026-12-22",
+      "photo_url": "https://pic.nekretnine.rs/image/22466747/xxl.jpg",
+      "photo_urls": [
+        "https://pic.nekretnine.rs/image/22466747/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22477223/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22477233/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22477239/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22477247/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22477253/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22477261/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22477269/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22477279/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22477285/xxl.jpg"
+      ],
+      "rejected": true,
+      "score": 7,
+      "score_data": {
+        "score": 7,
+        "residents_500": 266,
+        "residents_1000": 2268,
+        "transit_300": 1,
+        "shops_300": 2,
+        "food_400": 0,
+        "offices_500": 6,
+        "edu_500": 0,
+        "competitors_200": 0,
+        "nearest_dodo_km": 4.79,
+        "breakdown": {
+          "catchment": 0.03,
+          "secondary": 0.06,
+          "transit": 0.17,
+          "retail": 0.05,
+          "food": 0.0,
+          "daytime": 0.15,
+          "comp_penalty": 0.0,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": 1650,
+        "residents_500_osm_raw": 266,
+        "low_rise_flag": true
+      },
+      "scored_at": "2026-12-23T07:31:11.601957+00:00"
+    },
+    "nekretnine_1774883": {
+      "source": "nekretnine.rs",
+      "id": "1774883",
+      "url": "https://www.nekretnine.rs/oglasi/1774883/",
+      "area_m2": 126,
+      "price_eur": 3200,
+      "floor": null,
+      "address": "",
+      "district": "Profesorska kolonija - Hala Pionir",
+      "subdistrict": null,
+      "first_seen_at": "2026-12-23T07:25:02.731823+00:00",
+      "last_seen_at": "2026-12-23T07:25:02.731838+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "duplicate_of:4zida_6974c341b026e559c50fa990",
+        "uncertain_floor",
+        "uncertain_ceiling"
+      ],
+      "description": "U ponudi je prostran lokal na prometnoj ulici, idealan za različite delatnosti. Merena površina lokala je 170 m2, raspoređena na dve etaže.\n\nStruktura prostora:\nVeći open space sa izlogom prema ulici\nOdvojena prostorija pogodna za kancelariju\nDonja etaža: otvoren višenamenski prostor\n\nLokal je lako prilagodljiv različitim potrebama  pogodan je za prodavnicu, kafeteriju, kladionicu ili druge delatnosti koje zahtevaju vidljivu i prometnu lokaciju.\n\nPrednosti:\nAtraktivna i frekventna lokacija\nProstran i svetao prostor\nFleksibilna unutrašnja raspodela\n\nAgencijska provizija 50% vrednosti jedne mesečne zakupnine\nAgent: Lazar Krljić  br. licence  6906\n\"Art nekretnine\" d.o.o. Beograd\nReg. br.339\n069/425-02-88\n069/425-02-99\nLK02 .",
+      "geo_lat": 44.81741714,
+      "geo_lon": 20.48318672,
+      "geo_source": "detail",
+      "refreshed_at": "2026-12-22",
+      "published_at": "2026-12-22",
+      "photo_url": "https://pic.nekretnine.rs/image/22468313/xxl.jpg",
+      "photo_urls": [
+        "https://pic.nekretnine.rs/image/22468313/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22489625/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22489631/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22489637/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22489643/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22489651/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22489655/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22489661/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22489665/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22489671/xxl.jpg"
+      ],
+      "rejected": true,
+      "duplicate_of": "4zida_6974c341b026e559c50fa990"
+    },
+    "nekretnine_1774715": {
+      "source": "nekretnine.rs",
+      "id": "1774715",
+      "url": "https://www.nekretnine.rs/oglasi/1774715/",
+      "area_m2": 110,
+      "price_eur": 2530,
+      "floor": null,
+      "address": "",
+      "district": "Golf naselje - Košutnjak",
+      "subdistrict": null,
+      "first_seen_at": "2026-12-23T07:25:03.129083+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.129097+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "duplicate_of:nekretnine_1254911",
+        "uncertain_floor",
+        "uncertain_ceiling"
+      ],
+      "description": "Izdaje se poslovni prostor na odličnoj lokaciji na Banovom brdu u poslovnoj zgradi. Prostor je pogodan za sve delatnosti kancelarijskog tipa. U zakupninu su uračunati svi troškovi. Postoji mogućnost zakupa dva garažna mesto po ceni od 80E mesečno. Zakupodavac pravno lice.\n\nAgencijska provizija 50% vrednosti jedne mesečne zakupnine \nAgent: Miloš Graora br. licence 4996\nArt nekretnine d.o.o. Beograd. \nReg. br. 339 \n069/425-02-88\n069/425-02-99\nMG06 .",
+      "geo_lat": 44.77389908,
+      "geo_lon": 20.41659927,
+      "geo_source": "detail",
+      "refreshed_at": "2026-12-22",
+      "published_at": "2026-12-22",
+      "photo_url": "https://pic.nekretnine.rs/image/22468029/xxl.jpg",
+      "photo_urls": [
+        "https://pic.nekretnine.rs/image/22468029/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22488519/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22488525/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22488531/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22488537/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22488543/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22488547/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22488553/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22488559/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22488565/xxl.jpg"
+      ],
+      "rejected": true,
+      "duplicate_of": "nekretnine_1254911"
+    },
+    "nekretnine_1773995": {
+      "source": "nekretnine.rs",
+      "id": "1773995",
+      "url": "https://www.nekretnine.rs/oglasi/1773995/",
+      "area_m2": 119,
+      "price_eur": 2500,
+      "floor": "prizemlje",
+      "address": "",
+      "district": "Vračar (Kalenić - Slavija - Cvetni Trg)",
+      "subdistrict": null,
+      "first_seen_at": "2026-12-23T07:25:03.542500+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.542515+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "duplicate_of:halooglasi_5425647898030",
+        "uncertain_ceiling"
+      ],
+      "description": "Atraktivan poslovni prostor u prizemlju, sa izlogom dužine oko 9 metara! Izdaje se poslovni lokal površine 119 m, na atraktivnoj lokaciji u Ulici cara Nikolaja II. Crveni krst, Vračar.\nLokal se u celosti nalazi u prizemlju, što omogućava jednostavan pristup i praktično korišćenje prostora za različite poslovne delatnosti. Posebnu prednost predstavlja izlog dužine oko 9 metara, koji pruža odličnu vidljivost sa ulice i mogućnost za isticanje brenda, reklame i izlaganje proizvoda. Prostor je pogodan za različite namene: maloprodaju, salon, ordinaciju, showroom, predstavništvo firme, kancelarije ili druge uslužne delatnosti.Prednosti lokala * Površina: 119 m * Položaj: ceo lokal u prizemlju * Izlog: oko 9 metara dužine* Lokacija: Crveni krst, Vračar.\nNamena: pogodan za različite poslovne delatnosti. Odlična prilika za kompanije i preduzetnike koji traže prostran, lako dostupan i dobro vidljiv poslovni prostor na Vračaru.\n\nAgencijska provizija 50% vrednosti prve mesečne zakupnine\nAgent: Raško Jorović, br. licence: 015\nArt nekretnine d.o.o. Beograd \nReg. br. 339\n069/42-50-288\n069/42-50-299\nSS23\nID 17171 .",
+      "geo_lat": 44.79800034,
+      "geo_lon": 20.47949982,
+      "geo_source": "detail",
+      "refreshed_at": "2026-12-22",
+      "published_at": "2026-12-22",
+      "photo_url": "https://pic.nekretnine.rs/image/22466889/xxl.jpg",
+      "photo_urls": [
+        "https://pic.nekretnine.rs/image/22466889/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22482797/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22482803/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22482807/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22482811/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22482813/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22482819/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22482823/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22482827/xxl.jpg",
+        "https://pic.nekretnine.rs/image/22482833/xxl.jpg"
+      ],
+      "rejected": true,
+      "duplicate_of": "halooglasi_5425647898030"
+    },
+    "nekretnine_1774221": {
+      "source": "nekretnine.rs",
+      "id": "1774221",
+      "url": "https://www.nekretnine.rs/oglasi/1774221/",
+      "area_m2": 194,
+      "price_eur": 2000,
+      "floor": "prizemlje",
+      "address": "Poslovni prostor, Novi Grad, Beograd",
+      "district": "Novi Grad",
+      "first_seen_at": "2026-12-23T07:25:03.951148+00:00",
+      "last_seen_at": "2026-12-23T07:25:03.951163+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "office:\\bposlovna\\s+zgrada\\b",
+        "price_per_m2=10.3"
+      ]
+    },
+    "nekretnine_1774963": {
+      "source": "nekretnine.rs",
+      "id": "1774963",
+      "url": "https://www.nekretnine.rs/oglasi/1774963/",
+      "area_m2": 104,
+      "price_eur": 1500,
+      "floor": null,
+      "address": "Poslovni prostor, Kalenić - Slavija - Cvetni Trg, Beograd",
+      "district": "Vračar (Kalenić - Slavija - Cvetni Trg)",
+      "first_seen_at": "2026-12-23T07:25:04.365886+00:00",
+      "last_seen_at": "2026-12-23T07:25:04.365899+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=14.4"
+      ],
+      "score": 82,
+      "score_data": {
+        "score": 82,
+        "residents_500": 22480,
+        "residents_1000": 79139,
+        "transit_300": 18,
+        "shops_300": 90,
+        "food_400": 90,
+        "offices_500": 48,
+        "edu_500": 8,
+        "competitors_200": 15,
+        "nearest_dodo_km": 1.54,
+        "breakdown": {
+          "catchment": 1.0,
+          "secondary": 1.0,
+          "transit": 1.0,
+          "retail": 1.0,
+          "food": 1.0,
+          "daytime": 1.0,
+          "comp_penalty": 1.0,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": 9189,
+        "residents_500_osm_raw": 22480
+      },
+      "scored_at": "2026-12-23T07:31:20.781848+00:00"
+    },
+    "nekretnine_1774713": {
+      "source": "nekretnine.rs",
+      "id": "1774713",
+      "url": "https://www.nekretnine.rs/oglasi/1774713/",
+      "area_m2": 113,
+      "price_eur": 1700,
+      "floor": "4. sprat",
+      "address": "Poslovni prostor, Klinički centar - Kneza Milosa, Beograd",
+      "district": "Klinički centar - Kneza Milosa",
+      "first_seen_at": "2026-12-23T07:25:04.811991+00:00",
+      "last_seen_at": "2026-12-23T07:25:04.812006+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "floor=4. sprat",
+        "price_per_m2=15.0"
+      ]
+    },
+    "nekretnine_1774733": {
+      "source": "nekretnine.rs",
+      "id": "1774733",
+      "url": "https://www.nekretnine.rs/oglasi/1774733/",
+      "area_m2": 145,
+      "price_eur": 1740,
+      "floor": null,
+      "address": "Poslovni prostor, Hram Svetog Save - Neimar - Čubura, Beograd",
+      "district": "Vračar (Hram Svetog Save - Neimar - Čubura)",
+      "first_seen_at": "2026-12-23T07:25:05.209767+00:00",
+      "last_seen_at": "2026-12-23T07:25:05.209781+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=12.0"
+      ],
+      "score": 82,
+      "score_data": {
+        "score": 82,
+        "residents_500": 23711,
+        "residents_1000": 70231,
+        "transit_300": 8,
+        "shops_300": 114,
+        "food_400": 93,
+        "offices_500": 101,
+        "edu_500": 6,
+        "competitors_200": 27,
+        "nearest_dodo_km": 1.87,
+        "breakdown": {
+          "catchment": 1.0,
+          "secondary": 1.0,
+          "transit": 1.0,
+          "retail": 1.0,
+          "food": 1.0,
+          "daytime": 1.0,
+          "comp_penalty": 1.0,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": 11846,
+        "residents_500_osm_raw": 23711
+      },
+      "scored_at": "2026-12-23T07:31:21.497108+00:00"
+    },
+    "nekretnine_1774379": {
+      "source": "nekretnine.rs",
+      "id": "1774379",
+      "url": "https://www.nekretnine.rs/oglasi/1774379/",
+      "area_m2": 127,
+      "price_eur": 1500,
+      "floor": null,
+      "address": "Poslovni prostor, Centar - Skupština - Terazije, Beograd",
+      "district": "Centar - Skupština - Terazije",
+      "first_seen_at": "2026-12-23T07:25:05.602806+00:00",
+      "last_seen_at": "2026-12-23T07:25:05.602818+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "office:\\d+\\s*kancelarij(?:a|e|sk",
+        "price_per_m2=11.8"
+      ]
+    },
+    "nekretnine_1774619": {
+      "source": "nekretnine.rs",
+      "id": "1774619",
+      "url": "https://www.nekretnine.rs/oglasi/1774619/",
+      "area_m2": 180,
+      "price_eur": 2000,
+      "floor": null,
+      "address": "Poslovni prostor, Centar - Skupština - Terazije, Beograd",
+      "district": "Centar - Skupština - Terazije",
+      "first_seen_at": "2026-12-23T07:25:06.019445+00:00",
+      "last_seen_at": "2026-12-23T07:25:06.019457+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=11.1"
+      ],
+      "score": 82,
+      "score_data": {
+        "score": 82,
+        "residents_500": 17561,
+        "residents_1000": 54095,
+        "transit_300": 11,
+        "shops_300": 180,
+        "food_400": 165,
+        "offices_500": 61,
+        "edu_500": 19,
+        "competitors_200": 56,
+        "nearest_dodo_km": 0.57,
+        "breakdown": {
+          "catchment": 1.0,
+          "secondary": 1.0,
+          "transit": 1.0,
+          "retail": 1.0,
+          "food": 1.0,
+          "daytime": 1.0,
+          "comp_penalty": 1.0,
+          "cannib_penalty": 0.05
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": 7053,
+        "residents_500_osm_raw": 17561
+      },
+      "scored_at": "2026-12-23T07:31:22.324542+00:00"
+    },
+    "nekretnine_1773341": {
+      "source": "nekretnine.rs",
+      "id": "1773341",
+      "url": "https://www.nekretnine.rs/oglasi/1773341/",
+      "area_m2": 216,
+      "price_eur": 3600,
+      "floor": null,
+      "address": "Poslovni prostor, Centar - Skupština - Terazije, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:25:06.811854+00:00",
+      "last_seen_at": "2026-12-23T07:25:06.811887+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=16.7"
+      ]
+    },
+    "nekretnine_1774053": {
+      "source": "nekretnine.rs",
+      "id": "1774053",
+      "url": "https://www.nekretnine.rs/oglasi/1774053/",
+      "area_m2": 199,
+      "price_eur": 1600,
+      "floor": null,
+      "address": "Poslovni prostor, Paviljoni - Pariske komune - Ikarus, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:25:07.652519+00:00",
+      "last_seen_at": "2026-12-23T07:25:07.652546+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=8.0"
+      ]
+    },
+    "nekretnine_1774357": {
+      "source": "nekretnine.rs",
+      "id": "1774357",
+      "url": "https://www.nekretnine.rs/oglasi/1774357/",
+      "area_m2": 100,
+      "price_eur": 1100,
+      "floor": null,
+      "address": "Poslovni prostor, Centar - Skupština - Terazije, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:25:08.466243+00:00",
+      "last_seen_at": "2026-12-23T07:25:08.466271+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price=1100"
+      ]
+    },
+    "nekretnine_1774953": {
+      "source": "nekretnine.rs",
+      "id": "1774953",
+      "url": "https://www.nekretnine.rs/oglasi/1774953/",
+      "area_m2": 198,
+      "price_eur": 2700,
+      "floor": null,
+      "address": "Poslovni prostor, Sava Centar, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:26:31.743049+00:00",
+      "last_seen_at": "2026-12-23T07:26:31.743068+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=13.6"
+      ]
+    },
+    "nekretnine_1773987": {
+      "source": "nekretnine.rs",
+      "id": "1773987",
+      "url": "https://www.nekretnine.rs/oglasi/1773987/",
+      "area_m2": 124,
+      "price_eur": 1200,
+      "floor": null,
+      "address": "Poslovni prostor, Kalenić - Slavija - Cvetni Trg, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:26:32.567601+00:00",
+      "last_seen_at": "2026-12-23T07:26:32.567635+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price=1200"
+      ]
+    },
+    "nekretnine_1774223": {
+      "source": "nekretnine.rs",
+      "id": "1774223",
+      "url": "https://www.nekretnine.rs/oglasi/1774223/",
+      "area_m2": 180,
+      "price_eur": 1500,
+      "floor": null,
+      "address": "Poslovni prostor, Senjak - Bara Venecija, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:26:33.387657+00:00",
+      "last_seen_at": "2026-12-23T07:26:33.387691+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=8.3"
+      ]
+    },
+    "nekretnine_1773507": {
+      "source": "nekretnine.rs",
+      "id": "1773507",
+      "url": "https://www.nekretnine.rs/oglasi/1773507/",
+      "area_m2": 100,
+      "price_eur": 750,
+      "address": "Poslovni prostor, Altina - Galenika, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:26:33.387770+00:00",
+      "last_seen_at": "2026-12-23T07:26:33.387778+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_far",
+        "price=750"
+      ]
+    },
+    "nekretnine_1774985": {
+      "source": "nekretnine.rs",
+      "id": "1774985",
+      "url": "https://www.nekretnine.rs/oglasi/1774985/",
+      "area_m2": 121,
+      "price_eur": 1200,
+      "floor": null,
+      "address": "Poslovni prostor, Mali Mokri Lug - Zvezdara, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:26:34.208740+00:00",
+      "last_seen_at": "2026-12-23T07:26:34.208767+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price=1200"
+      ]
+    },
+    "nekretnine_1775041": {
+      "source": "nekretnine.rs",
+      "id": "1775041",
+      "url": "https://www.nekretnine.rs/oglasi/1775041/",
+      "area_m2": 200,
+      "price_eur": 2376,
+      "floor": null,
+      "address": "Poslovni prostor, Gornji Grad, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:26:35.008808+00:00",
+      "last_seen_at": "2026-12-23T07:26:35.008832+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=11.9"
+      ]
+    },
+    "nekretnine_1774517": {
+      "source": "nekretnine.rs",
+      "id": "1774517",
+      "url": "https://www.nekretnine.rs/oglasi/1774517/",
+      "area_m2": 201,
+      "price_eur": 2400,
+      "floor": null,
+      "address": "Poslovni prostor, Centar - Skupština - Terazije, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:26:35.810682+00:00",
+      "last_seen_at": "2026-12-23T07:26:35.810700+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=11.9"
+      ]
+    },
+    "nekretnine_1774659": {
+      "source": "nekretnine.rs",
+      "id": "1774659",
+      "url": "https://www.nekretnine.rs/oglasi/1774659/",
+      "area_m2": 110,
+      "price_eur": 1900,
+      "floor": null,
+      "address": "Poslovni prostor, Centar - Skupština - Terazije, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:26:36.603249+00:00",
+      "last_seen_at": "2026-12-23T07:26:36.603273+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=17.3"
+      ]
+    },
+    "nekretnine_1775023": {
+      "source": "nekretnine.rs",
+      "id": "1775023",
+      "url": "https://www.nekretnine.rs/oglasi/1775023/",
+      "area_m2": 110,
+      "price_eur": 1400,
+      "floor": null,
+      "address": "Poslovni prostor, Centar - Skupština - Terazije, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:26:37.383655+00:00",
+      "last_seen_at": "2026-12-23T07:26:37.383674+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=12.7"
+      ]
+    },
+    "nekretnine_1774763": {
+      "source": "nekretnine.rs",
+      "id": "1774763",
+      "url": "https://www.nekretnine.rs/oglasi/1774763/",
+      "area_m2": 109,
+      "price_eur": 2100,
+      "floor": null,
+      "address": "Poslovni prostor, Fontana - Studentski grad, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:26:38.190344+00:00",
+      "last_seen_at": "2026-12-23T07:26:38.190373+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=19.3"
+      ]
+    },
+    "nekretnine_1774001": {
+      "source": "nekretnine.rs",
+      "id": "1774001",
+      "url": "https://www.nekretnine.rs/oglasi/1774001/",
+      "area_m2": 145,
+      "price_eur": 2520,
+      "floor": null,
+      "address": "Poslovni prostor, Stari Aerodrom, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:26:38.955877+00:00",
+      "last_seen_at": "2026-12-23T07:26:38.955902+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=17.4"
+      ]
+    },
+    "nekretnine_1774213": {
+      "source": "nekretnine.rs",
+      "id": "1774213",
+      "url": "https://www.nekretnine.rs/oglasi/1774213/",
+      "area_m2": 153,
+      "price_eur": 950,
+      "address": "Poslovni prostor, Mirijevo - Novo Mirijevo, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:26:38.955990+00:00",
+      "last_seen_at": "2026-12-23T07:26:38.955997+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_far",
+        "price=950"
+      ]
+    },
+    "nekretnine_1774681": {
+      "source": "nekretnine.rs",
+      "id": "1774681",
+      "url": "https://www.nekretnine.rs/oglasi/1774681/",
+      "area_m2": 216,
+      "price_eur": 4020,
+      "floor": null,
+      "address": "Poslovni prostor, Mladost - Blok 63-64, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:26:39.744362+00:00",
+      "last_seen_at": "2026-12-23T07:26:39.744388+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=18.6"
+      ]
+    },
+    "nekretnine_1774143": {
+      "source": "nekretnine.rs",
+      "id": "1774143",
+      "url": "https://www.nekretnine.rs/oglasi/1774143/",
+      "area_m2": 149,
+      "price_eur": 1400,
+      "floor": null,
+      "address": "Poslovni prostor, Jajinci, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:26:40.530509+00:00",
+      "last_seen_at": "2026-12-23T07:26:40.530533+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=9.4"
+      ]
+    },
+    "nekretnine_1773339": {
+      "source": "nekretnine.rs",
+      "id": "1773339",
+      "url": "https://www.nekretnine.rs/oglasi/1773339/",
+      "area_m2": 210,
+      "price_eur": 3200,
+      "floor": null,
+      "address": "Poslovni prostor, Centar - Skupština - Terazije, Beograd",
+      "district": "",
+      "first_seen_at": "2026-12-23T07:26:41.308743+00:00",
+      "last_seen_at": "2026-12-23T07:26:41.308766+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "price_per_m2=15.2"
       ]
     }
   },
@@ -147260,7 +147968,7 @@
     }
   },
   "first_run": false,
-  "last_cycle_at": "2026-12-22T20:24:40.203069+00:00",
+  "last_cycle_at": "2026-12-23T07:31:22.324581+00:00",
   "sent_messages": {
     "legacy_0": {
       "sent_at": "2026-05-09T07:23:41.346227+00:00",
@@ -149097,13 +149805,13 @@
   },
   "feedback_aggregates": {
     "by_district": {
-      "Stari Grad (Dorćol)": {
-        "like": 0,
-        "dislike": 18
-      },
       "Stari Grad": {
         "like": 1,
         "dislike": 34
+      },
+      "Stari Grad (Dorćol)": {
+        "like": 0,
+        "dislike": 18
       },
       "Novi Beograd (Blok 66a)": {
         "like": 0,
@@ -149113,13 +149821,13 @@
         "like": 2,
         "dislike": 52
       },
-      "Vračar": {
-        "like": 2,
-        "dislike": 102
-      },
       "Vračar (Hram Svetog Save - Neimar - Čubura)": {
         "like": 0,
         "dislike": 20
+      },
+      "Vračar": {
+        "like": 2,
+        "dislike": 102
       },
       "Vračar (Cubura)": {
         "like": 0,
@@ -149157,13 +149865,13 @@
         "like": 0,
         "dislike": 2
       },
-      "Zvezdara": {
-        "like": 2,
-        "dislike": 57
-      },
       "Zvezdara (Kluz)": {
         "like": 0,
         "dislike": 2
+      },
+      "Zvezdara": {
+        "like": 2,
+        "dislike": 57
       },
       "Vračar (Kalenić - Slavija - Cvetni Trg)": {
         "like": 0,
@@ -149177,13 +149885,13 @@
         "like": 1,
         "dislike": 2
       },
-      "Voždovac (Autokomanda)": {
-        "like": 1,
-        "dislike": 4
-      },
       "Voždovac": {
         "like": 2,
         "dislike": 26
+      },
+      "Voždovac (Autokomanda)": {
+        "like": 1,
+        "dislike": 4
       },
       "Novi Beograd (Blok 65)": {
         "like": 0,
@@ -149345,13 +150053,13 @@
         "like": 0,
         "dislike": 4
       },
-      "Palilula (Bulevar despota Stefana)": {
-        "like": 0,
-        "dislike": 1
-      },
       "Palilula": {
         "like": 0,
         "dislike": 21
+      },
+      "Palilula (Bulevar despota Stefana)": {
+        "like": 0,
+        "dislike": 1
       },
       "Ušće - Gazela - Staro Sajmište": {
         "like": 0,
@@ -149713,11 +150421,11 @@
         "like": 0,
         "dislike": 2
       },
-      "Rakovica": {
+      "Rakovica (Miljakovac)": {
         "like": 0,
         "dislike": 1
       },
-      "Rakovica (Miljakovac)": {
+      "Rakovica": {
         "like": 0,
         "dislike": 1
       },
@@ -149783,18 +150491,18 @@
       }
     },
     "source": "sheet_col_K",
-    "updated_at": "2026-12-22T20:30:55.975792+00:00"
+    "updated_at": "2026-12-23T07:32:27.619713+00:00"
   },
   "last_cycle_stats": {
-    "at": "2026-12-22T20:24:40.203074+00:00",
+    "at": "2026-12-23T07:31:22.324588+00:00",
     "sweep_raw": 993,
-    "new": 0,
+    "new": 4,
     "passes": 0,
-    "rejects": 3,
+    "rejects": 20,
     "sources_down": []
   },
   "canary": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "results": {
       "nekretnine_api": "ok",
       "cityexpert_api": "ok",
