@@ -60,6 +60,28 @@ def halo_get(url, timeout=15, attempts=4):
     return None
 
 
+def ce_get(url, timeout=20, ok=(200,)):
+    """GET cityexpert.rs: с 23.12.2026 Cloudflare отдаёт голому curl 403.
+    Браузерный отпечаток проходит напрямую; если нет (DC-IP GitHub), то прокси.
+    Возвращает Response с кодом из ok (check_status передаёт и 404/410) либо None."""
+    if not HAS_CFFI:
+        return None
+    routes = [None, None] + ([True] * 4 if HALO_PROXY else [])
+    for i, via_proxy in enumerate(routes):
+        pr = _halo_proxy_url() if via_proxy else None
+        try:
+            r = cffi_requests.get(url, impersonate=_HALO_IMPS[(i + 2) % len(_HALO_IMPS)],
+                                  timeout=timeout, allow_redirects=True,
+                                  proxies={'http': pr, 'https': pr} if pr else None)
+            if r.status_code in ok and 'Just a moment' not in r.text[:3000]:
+                return r
+        except Exception:
+            pass
+        if via_proxy:
+            _halo_sid[0] += 1
+    return None
+
+
 def nek_get(url, timeout=20, attempts=6):
     """GET nekretnine.rs detail: DataDome режет обычный curl по TLS-отпечатку (403).
     2026-07-16 curl_cffi chrome131 проходил напрямую; 2026-07-22 DataDome ужесточился
@@ -258,7 +280,8 @@ def sweep_cityexpert(pages=3):
         }
         url = 'https://cityexpert.rs/api/Search?req=' + quote(json.dumps(req, separators=(',', ':')))
         t0 = time.time()
-        body, rc = fetch(url)
+        r_ = ce_get(url)
+        body, rc = (r_.text, 0) if r_ is not None else ('', 1)
         dt = time.time() - t0
         if rc != 0 or len(body) < 100:
             print(f'  cityexpert p{p}: FAIL rc={rc} len={len(body)}', file=sys.stderr)

@@ -238,6 +238,9 @@ def fetch_html(url, timeout=20):
         # halo_get: ретраи + прокси (HALO_PROXY) — с DC-IP GitHub напрямую 403
         r = curl_sweep.halo_get(url, timeout=timeout)
         return (r.text, r.status_code) if r is not None else ('', 0)
+    if 'cityexpert.rs' in url:
+        r = curl_sweep.ce_get(url, timeout=timeout)
+        return (r.text, r.status_code) if r is not None else ('', 0)
     if 'nekretnine.rs' in url:
         # DataDome режет обычный curl по TLS (403-заглушка без __NEXT_DATA__);
         # nek_get: curl_cffi напрямую → при неудаче residential-прокси (2026-07-16)

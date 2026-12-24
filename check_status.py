@@ -136,6 +136,14 @@ def fetch(url, timeout=20):
         except Exception as e:
             return 'ERR', 0, str(e)[:80], None
 
+    if 'cityexpert.rs' in url:
+        import curl_sweep
+        r = curl_sweep.ce_get(url, timeout=timeout, ok=(200, 404, 410))
+        if r is None:
+            return 'ERR', 0, 'CF block after retries', None
+        m = re.search(r'<title>([^<]*)</title>', r.text)
+        return str(r.status_code), len(r.text), (m.group(1).strip() if m else ''), None
+
     try:
         r = subprocess.run(
             ['curl', '-sL', '-A', UA, '--max-time', str(timeout),
