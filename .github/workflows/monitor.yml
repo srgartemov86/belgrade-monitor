@@ -19,30 +19,40 @@ permissions:
   contents: write
 
 jobs:
-  # halooglasi (Cloudflare) и nekretnine (DataDome) режут DC-IP GitHub, поэтому
-  # в облаке нужен прокси DataImpulse. 23.11.2026 у него кончился трафик
-  # (407 TRAFFIC_EXHAUSTED), halooglasi молча отдавал 0 лотов. Поэтому перед
-  # циклом пробуем прокси: жив → облако GitHub, мёртв → self-hosted runner на
-  # Mac Сергея (сербский домашний IP, без прокси; пока Mac спит, джоб ждёт).
+  # halooglasi (Cloudflare) и nekretnine (DataDome) режут DC-IP GitHub. Выбор пути:
+  #   proxy     прокси DataImpulse жив → облако через прокси;
+  #   firecrawl прокси мёртв (24.12.2026: 407 TRAFFIC_EXHAUSTED), но у Firecrawl
+  #             есть кредиты → облако, эти сайты через его API (firecrawl.py);
+  #   mac       ничего нет → self-hosted runner на Mac Сергея (сербский IP;
+  #             пока Mac спит, джоб ждёт в очереди).
   pick-runner:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
       runner: ${{ steps.probe.outputs.runner }}
+      mode: ${{ steps.probe.outputs.mode }}
     steps:
       - id: probe
         env:
           PX: ${{ secrets.HALO_PROXY }}
+          FC: ${{ secrets.FIRECRAWL_API_KEY }}
         run: |
-          runner='["self-hosted","belgrade-mac"]'
-          for i in 1 2 3; do
+          mode=mac
+          for i in 1 2; do
             [ -n "$PX" ] || break
             code=$(curl -s -m 20 -x "$PX" -o /dev/null -w '%{http_code}' https://www.gstatic.com/generate_204 || true)
             echo "proxy probe $i: $code"
-            if [ "$code" = 204 ]; then runner='"ubuntu-latest"'; break; fi
-            sleep 3
+            if [ "$code" = 204 ]; then mode=proxy; break; fi
+            sleep 2
           done
-          echo "runner=$runner" | tee -a "$GITHUB_OUTPUT"
+          if [ $mode = mac ] && [ -n "$FC" ]; then
+            left=$(curl -s -m 20 -H "Authorization: Bearer $FC" https://api.firecrawl.dev/v2/team/credit-usage | jq -r '.data.remainingCredits // 0 | floor' || echo 0)
+            echo "firecrawl credits left: $left"
+            if [ "${left:-0}" -ge 30 ] 2>/dev/null; then mode=firecrawl; fi
+          fi
+          runner='"ubuntu-latest"'
+          if [ $mode = mac ]; then runner='["self-hosted","belgrade-mac"]'; fi
+          { echo "mode=$mode"; echo "runner=$runner"; } | tee -a "$GITHUB_OUTPUT"
 
   cycle:
     needs: pick-runner
@@ -92,8 +102,11 @@ jobs:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_API_ID: ${{ secrets.TG_API_ID }}
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
-          # на Mac прокси не нужен (и не используется): пусто = напрямую
-          HALO_PROXY: ${{ runner.environment == 'github-hosted' && secrets.HALO_PROXY || '' }}
+          # ровно один транспорт по режиму; на Mac оба пусты = напрямую
+          HALO_PROXY: ${{ needs.pick-runner.outputs.mode == 'proxy' && secrets.HALO_PROXY || '' }}
+          FIRECRAWL_API_KEY: ${{ needs.pick-runner.outputs.mode == 'firecrawl' && secrets.FIRECRAWL_API_KEY || '' }}
+          FIRECRAWL_DAILY_CAP: ${{ vars.FIRECRAWL_DAILY_CAP }}
+          FIRECRAWL_SWEEP_PAGES: ${{ vars.FIRECRAWL_SWEEP_PAGES }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIZZA_QUIET: '1'
 

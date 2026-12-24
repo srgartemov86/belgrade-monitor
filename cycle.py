@@ -1208,17 +1208,30 @@ def run_process():
 
         t0 = time.time()
         all_l, sources_down, sweep_errors = [], [], []
+        # Облако без прокси: halooglasi через Firecrawl, раз в 8 ч (лимит страниц).
+        # Пропущенный по расписанию источник не считается упавшим.
+        _fc = curl_sweep.firecrawl
+        _halo_pages = 16
+        if _fc.ENABLED:
+            _halo_pages = 0
+            if _fc.hours_since_sweep() >= _fc.SWEEP_EVERY_H:
+                _halo_pages = int(os.environ.get('FIRECRAWL_SWEEP_PAGES') or _fc.SWEEP_PAGES)
 
         for name, fn, pages in [
             ('4zida', curl_sweep.sweep_4zida, 20),
             ('nekretnine', curl_sweep.sweep_nekretnine, 6),
             ('cityexpert', curl_sweep.sweep_cityexpert, 3),
-            ('halooglasi', curl_sweep.sweep_halooglasi, 16),
+            ('halooglasi', curl_sweep.sweep_halooglasi, _halo_pages),
             ('eurorent', curl_sweep.sweep_eurorent, 3),
         ]:
+            if not pages:
+                print(f'  {name}: sweep not due, skipped', file=sys.stderr)
+                continue
             try:
                 got = fn(pages=pages)
                 all_l.extend(got)
+                if name == 'halooglasi' and got and _fc.ENABLED and not DRY_RUN:
+                    _fc.mark_sweep()
                 # Ноль лотов = источник лёг (бан/прокси/вёрстка), а не «нет объявлений»:
                 # у всех четырёх сайтов в выдаче всегда десятки лотов. Раньше halooglasi
                 # молча отдавал 0 с 23.11 по 09.12 (умер прокси), а цикл считался успешным.
@@ -1650,6 +1663,11 @@ def run_process():
             # Далёкий промах по цене (8000€ / 900€) — это шум, не «почти подошло».
             if not p_ok and not (PRICE_NEAR_LOW <= p <= PRICE_NEAR_HIGH):
                 _silent_reject('price_far')
+                continue
+
+            # Лимит страниц Firecrawl бережём для лотов в рамках цены.
+            if _fc.ENABLED and src in ('halooglasi.com', 'nekretnine.rs'):
+                _silent_reject('no_detail')
                 continue
 
             # Фетч detail + структурная проверка перед публикацией.

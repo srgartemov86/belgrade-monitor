@@ -8,6 +8,8 @@ import json, os, re, subprocess, time, sys, html as html_lib
 from urllib.parse import quote, urlencode
 import requests
 
+import firecrawl
+
 try:
     from curl_cffi import requests as cffi_requests
     HAS_CFFI = True
@@ -43,6 +45,9 @@ def _halo_proxy_url():
 def halo_get(url, timeout=15, attempts=4):
     """GET halooglasi.com: ретраи с ротацией impersonate-профиля и exit-IP.
     Возвращает Response с status_code==200 и телом ≥5KB, либо None."""
+    if firecrawl.ENABLED:
+        r = firecrawl.get(url)
+        return r if r is not None and r.status_code == 200 and len(r.content) >= 5000 else None
     if not HAS_CFFI:
         return None
     for i in range(attempts):
@@ -88,6 +93,9 @@ def nek_get(url, timeout=20, attempts=6):
     и режет и cffi с «холодных» IP — поэтому при наличии residential-прокси ВСЕ
     попытки идут через него с ротацией exit-IP (direct с DC-IP GitHub бессмысленен).
     Возвращает Response 200 с __NEXT_DATA__, либо None."""
+    if firecrawl.ENABLED:
+        r = firecrawl.get(url)
+        return r if r is not None and '__NEXT_DATA__' in r.text else None
     if not HAS_CFFI:
         return None
     for i in range(attempts):
@@ -454,8 +462,14 @@ def sweep_halooglasi(pages=8):
         print('  halooglasi: SKIP (curl_cffi not installed)', file=sys.stderr)
         return []
     listings = []
+    # Фильтр цены и площади на стороне сайта (24.12.2026): без него 3055 лотов на
+    # 153 страницах, и 16 страниц показывали лишь десятую часть; с ним ~300 на 15.
+    # 2000 € = 100 м² × 20 €/м², дешевле всё равно отсекает PRICE_PER_M2_MIN.
+    flt = ('cena_d_from=2000&cena_d_to=6000&cena_d_unit=4'
+           '&kvadratura_d_from=100&kvadratura_d_to=220&kvadratura_d_unit=1')
     for p in range(1, pages+1):
-        url = f'https://www.halooglasi.com/nekretnine/izdavanje-poslovnog-prostora/beograd?page={p}'
+        url = ('https://www.halooglasi.com/nekretnine/izdavanje-poslovnog-prostora/'
+               f'beograd?{flt}&page={p}')
         t0 = time.time()
         # halo_get: ротация impersonate-профилей против CF-челленджей;
         # через HALO_PROXY (GitHub Actions) ещё и ротация exit-IP с ретраями.
@@ -477,6 +491,8 @@ def sweep_halooglasi(pages=8):
             print(f'  halooglasi p{p}: JSON err {e}', file=sys.stderr)
             continue
         ads = data.get('Ads', [])
+        if not ads:
+            break
         page_n = 0
         for ad in ads:
             fields = _parse_halooglasi_listhtml(html_lib.unescape(ad.get('ListHTML', '') or ''))

@@ -27,6 +27,8 @@ Stale-grace:
 import json, re, subprocess, time, sys, os, datetime as dt
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
+import firecrawl
+
 try:
     from curl_cffi import requests as cffi_requests
     HAS_CFFI = True
@@ -266,6 +268,9 @@ def main():
     for src, items in by_source.items():
         items.sort(key=lambda x: str(state['listings'][x[0]].get('last_seen_at') or ''))
         cap = MAX_PER_CYCLE_PER_SOURCE.get(src, 10)
+        if firecrawl.ENABLED and src in ('halooglasi.com', 'nekretnine.rs'):
+            # Лимит страниц: проверяем понемногу и только в прогоне со свипом
+            cap = 2 if firecrawl.hours_since_sweep() < 1 else 0
         plan.append((src, items[:cap], items[cap:]))
         print(f'  {src:15} candidates={len(items):>3} checking={min(cap,len(items)):>2} deferred={max(0,len(items)-cap):>3}')
 
