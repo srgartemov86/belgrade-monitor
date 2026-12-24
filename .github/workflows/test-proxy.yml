@@ -1,0 +1,24 @@
+name: test-proxy
+# Ручная диагностика DataImpulse: жив ли шлюз/баланс и проходят ли сайты.
+# Репо публичное: печатаем только коды и строки ответа шлюза («< »),
+# исходящие заголовки curl -v содержат Proxy-Authorization, их не выводим.
+on:
+  workflow_dispatch: {}
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Probe
+        env:
+          PX: ${{ secrets.HALO_PROXY }}
+        run: |
+          [ -n "$PX" ] || { echo "HALO_PROXY empty"; exit 1; }
+          for cc in rs cy ro; do
+            P=$(printf '%s' "$PX" | sed -E "s/__cr\.[a-z]{2}/__cr.$cc/")
+            echo "== $cc"
+            curl -sv -m 25 -x "$P" -o /dev/null -w 'connect=%{http_connect} http=%{http_code} exit=%{exitcode}\n' \
+              https://www.gstatic.com/generate_204 2>/tmp/v || true
+            grep -E '^< (HTTP|X-|Proxy-Status)' /tmp/v | head -5 || true
+          done
