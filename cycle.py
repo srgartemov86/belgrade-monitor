@@ -1368,6 +1368,11 @@ def run_process():
             # else: new OR zombie (no terminal status) — fall through to detail-fetch
 
             html, status = fetch_html(cand['url'])
+            if (not html and src == 'halooglasi.com' and curl_sweep.firecrawl.ENABLED
+                    and curl_sweep.firecrawl.remaining() <= 0):
+                # суточный лимит страниц: это не сбой лота, ждёт завтра
+                s['pending_candidates'].append(cand)
+                continue
             if not html and src == 'nekretnine.rs' and cand.get('lat') is not None:
                 # DataDome заглушил detail, но JSON-API свипа уже дал гео/фото/цену/
                 # площадь — обрабатываем на них с флагами uncertain (этаж/потолок
