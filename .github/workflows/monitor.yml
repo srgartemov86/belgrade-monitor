@@ -19,17 +19,40 @@ permissions:
   contents: write
 
 jobs:
+  # halooglasi (Cloudflare) и nekretnine (DataDome) режут DC-IP GitHub, поэтому
+  # в облаке нужен прокси DataImpulse. 23.11.2026 у него кончился трафик
+  # (407 TRAFFIC_EXHAUSTED), halooglasi молча отдавал 0 лотов. Поэтому перед
+  # циклом пробуем прокси: жив → облако GitHub, мёртв → self-hosted runner на
+  # Mac Сергея (сербский домашний IP, без прокси; пока Mac спит, джоб ждёт).
+  pick-runner:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      runner: ${{ steps.probe.outputs.runner }}
+    steps:
+      - id: probe
+        env:
+          PX: ${{ secrets.HALO_PROXY }}
+        run: |
+          runner='["self-hosted","belgrade-mac"]'
+          for i in 1 2 3; do
+            [ -n "$PX" ] || break
+            code=$(curl -s -m 20 -x "$PX" -o /dev/null -w '%{http_code}' https://www.gstatic.com/generate_204 || true)
+            echo "proxy probe $i: $code"
+            if [ "$code" = 204 ]; then runner='"ubuntu-latest"'; break; fi
+            sleep 3
+          done
+          echo "runner=$runner" | tee -a "$GITHUB_OUTPUT"
+
   cycle:
-    # С 09.12.2026 — self-hosted runner на Mac Сергея (Сербия, домашний IP):
-    # halooglasi (Cloudflare) и nekretnine (DataDome) режут DC-IP GitHub, а
-    # прокси DataImpulse умер 23.11 и halooglasi молча отдавал 0 лотов.
-    # Пока Mac спит — джоб ждёт в очереди (concurrency держит один pending).
-    runs-on: [self-hosted, belgrade-mac]
+    needs: pick-runner
+    runs-on: ${{ fromJSON(needs.pick-runner.outputs.runner) }}
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
       # setup-python на self-hosted macOS лезет в /Users/runner → постоянный venv рядом с runner.
+      # В облаке тот же шаг просто создаёт venv с нуля.
       - name: Python venv
         run: |
           V="$HOME/actions-runner-belgrade/venv"
@@ -69,6 +92,8 @@ jobs:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_API_ID: ${{ secrets.TG_API_ID }}
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          # на Mac прокси не нужен (и не используется): пусто = напрямую
+          HALO_PROXY: ${{ runner.environment == 'github-hosted' && secrets.HALO_PROXY || '' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIZZA_QUIET: '1'
 
