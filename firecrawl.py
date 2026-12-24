@@ -26,6 +26,8 @@ SWEEP_PAGES = 5  # 100 свежих лотов с фильтром ≈ 10 дне
 USAGE_PATH = os.path.join(os.environ.get('BG_DATA', '/Users/dodo/belgrade-monitor-cloud/data'),
                           'firecrawl_usage.json')
 _lock = threading.Lock()
+MIN_GAP_S = 6.5  # бесплатный тариф режет частоту: 24.12 подряд идущие страницы ловили 429
+_last = [0.0]
 
 
 class Resp:
@@ -68,7 +70,7 @@ def mark_sweep():
         _save(u)
 
 
-def get(url, attempts=2):
+def get(url, attempts=3):
     """Сырой HTML → Resp(text, код сайта) либо None (лимит, отказ API)."""
     with _lock:
         for i in range(attempts):
@@ -76,6 +78,8 @@ def get(url, attempts=2):
             if u['used'] >= DAILY_CAP:
                 print(f'  firecrawl: daily cap {DAILY_CAP} reached', file=sys.stderr)
                 return None
+            time.sleep(max(0, _last[0] + MIN_GAP_S - time.time()))
+            _last[0] = time.time()
             try:
                 r = requests.post(API, headers={'Authorization': f'Bearer {KEY}'}, timeout=90,
                                   json={'url': url, 'formats': ['rawHtml'], 'maxAge': 0,
@@ -98,5 +102,5 @@ def get(url, attempts=2):
             except Exception as e:
                 code = type(e).__name__
             print(f'  firecrawl try {i + 1}: {code} {url[:80]}', file=sys.stderr)
-            time.sleep(4 * (i + 1))
+            time.sleep(25 if code.startswith('429') else 4 * (i + 1))
     return None
